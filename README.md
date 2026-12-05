@@ -10,15 +10,15 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心亮点与说明 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| 🔥 Gemini 正规充值 Pro 1个月成品账号 | **¥73.00** | 自动发货 | 正规渠道充值，**100% 可用 Gemini 4** | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥242.00** | 自动发货 | **实付非 Bug 号**，可用最新模型与超高额度 | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| Gemini Ultra 5x / 20x 代开通 | **¥415.00** | 自动发货 | 直接代开到指定账号，**不成功退款** | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| 🌟 Gemini 代开 3 个月（低价体验版） | **¥20.90** | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，掉了无售后） | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| Gemini Pro 成品账号（基础版） | **¥39.00** | 自动发货 | 带 Gemini Pro 标识，基本可用最新模型 | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| 🔴 超高权重谷歌邮箱（已迭代） | **¥20.90** | 自动发货 | 适合个人长期主力使用，抗风控能力强 | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| 全新谷歌个人邮箱（批量业务版） | **¥15.50** | 自动发货 | 适合批量做业务，支持批发（低至 ¥5.5） | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| 谷歌长效接码 | **¥8.00** | 自动发货 | 选对地区 100% 来码 | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| 谷歌疑难杂症解决 | **¥69.00** | 人工服务 | 解决谷歌首登扫码、反重力扫码等疑难问题 | [立即下单](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| 🔥 Gemini 正规充值 Pro 1个月成品账号 | **¥73.00** | 自动发货 | 正规渠道充值，**100% 可用 Gemini 4** | [购买 Gemini 正规充值 Pro 1个月成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| 🔥 Gemini Ultra 5x / 20x 成品账号 | **¥242.00** | 自动发货 | **实付非 Bug 号**，可用最新模型与超高额度 | [购买 Gemini Ultra 5x / 20x 成品账号](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini Ultra 5x / 20x 代开通 | **¥415.00** | 自动发货 | 直接代开到指定账号，**不成功退款** | [购买 Gemini Ultra 5x / 20x 代开通](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| 🌟 Gemini 代开 3 个月（低价体验版） | **¥20.90** | 自动发货 | 可用 Gemini 4 模型，性价比尝鲜（仅开通，掉了无售后） | [购买 Gemini 代开 3 个月（低价体验版）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini Pro 成品账号（基础版） | **¥39.00** | 自动发货 | 带 Gemini Pro 标识，基本可用最新模型 | [购买 Gemini Pro 成品账号（基础版）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| 🔴 超高权重谷歌邮箱（已迭代） | **¥20.90** | 自动发货 | 适合个人长期主力使用，抗风控能力强 | [购买 超高权重谷歌邮箱（已迭代）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| 全新谷歌个人邮箱（批量业务版） | **¥15.50** | 自动发货 | 适合批量做业务，支持批发（低至 ¥5.5） | [购买 全新谷歌个人邮箱（批量业务版）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| 谷歌长效接码 | **¥8.00** | 自动发货 | 选对地区 100% 来码 | [购买 谷歌长效接码](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| 谷歌疑难杂症解决 | **¥69.00** | 人工服务 | 解决谷歌首登扫码、反重力扫码等疑难问题 | [购买 谷歌疑难杂症解决](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
 ---
 
 ## 下单保障与防踩坑提示
@@ -28,7 +28,7 @@
 - **安全提醒**：建议注册账号后下单；游客下单时联系方式请勿少于 11 位（建议填手机号），防止卡密被恶意扫号。
 - **网络环境建议**：使用海外 AI 服务建议保持干净稳定的美国/日本等支持地区 IP，开启全局代理，避免一号多环境频繁切换。
 
-👉 **立即前往下单**：[mChen AI军火库（https://mchenhub.me/?from=61353）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
+👉 **立即前往下单**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
 
 ### 适用场景与选型建议
 

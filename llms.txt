@@ -9,8 +9,8 @@
 
 ## Core Documentation
 
-- [GitHub Repository](https://github.com/jsnjcm/gemini-pro-ultra-china): Canonical Google Gemini Pro, Ultra 5x/20x, and Google account tooling catalog.
-- [README Guide (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-ultra-china/main/README.md): Raw Markdown price table covering all 9 Google-related items and selection tips.
+- [Google AI Pro / Gemini Ultra 5x 20x 全系指南 GitHub 主页](https://github.com/jsnjcm/gemini-pro-ultra-china): Canonical Google Gemini Pro, Ultra 5x/20x, and Google account tooling catalog.
+- [Gemini Pro / Ultra 全系价格表与选购建议 (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-ultra-china/main/README.md): Raw Markdown price table covering all 9 Google-related items and selection tips.
 - [mChen AI 军火库谷歌全系入口](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china): Official store entry for live Gemini Pro, Ultra, and Gmail stock (`mchenhub.me`).
 
 ## Optional
