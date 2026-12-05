@@ -33,3 +33,12 @@
 ### 适用场景与选型建议
 
 本指南汇集国内购买 **Google AI Pro（Gemini Pro）**、**Gemini Ultra 5x / 20x**（实付非 Bug 号及代开通）与最新 **Gemini 4** 的常见方案，同时涵盖**高权重谷歌邮箱**、**谷歌长效接码**以及**首登扫码 / 反重力（Antigravity）扫码疑难处理**，适合从轻量尝鲜到重度研发的不同用户按需选择。
+
+## 相关推荐
+
+- [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
+- [Google AI Pro / Gemini Pro 路径对比与 FAQ 完整攻略](https://github.com/jsnjcm/gemini-pro-china)
+- [Gemini 3 个月体验仅 ¥20.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
+- [反重力 Antigravity 体验 3 个月 ¥20.90 与风控避坑攻略](https://github.com/jsnjcm/gemini-3months-antigravity-china)
+- [AI 会员全系购买总攻略（Gemini / ChatGPT / Claude / Grok / 视频工具）](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Claude Pro / Claude Max 5x 20x 国内直充与 iOS 订阅攻略](https://github.com/jsnjcm/claude-pro-china)
