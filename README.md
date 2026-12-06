@@ -1,5 +1,7 @@
 # 2026 Google AI Pro / Gemini Pro / Gemini Ultra 5x 20x 国内购买与代充全攻略（不成功退款｜可用 Gemini 4）
 
+**本仓库汇集 Google AI Pro（Gemini Pro）与 Gemini Ultra 5x / 20x 全系方案的价格对照与选型指南**，涵盖 ¥73 正规 Pro 成品号（100% 可用 Gemini 4）、¥242 实付非 Bug 版 Ultra 成品号、¥415 Ultra 代开通、¥20.90 三个月体验档以及高权重谷歌邮箱、长效接码与首登/反重力扫码排查服务。
+
 国内用户开通 **Google AI Pro（Gemini Pro）** 或 **Gemini Ultra 5x/20x**，经常卡在“此优惠不适用于您的地区”、绑卡被拒、或者买到 Bug 号秒掉。
 
 这里整理了 **[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)** 谷歌 Gemini 全系在售商品——从 **100% 可用 Gemini 4 的正规 Pro 成品号**、**实付非 Bug 的 Ultra 5x/20x** 到 **高权重谷歌邮箱、长效接码、首登/反重力疑难解决**一站式搞定，**代充/代开不成功退款**。
