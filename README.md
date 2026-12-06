@@ -21,6 +21,7 @@
 - [30 秒速览（TL;DR）与适用边界](#30-秒速览tldr与适用边界)
 - [Gemini Pro 与 Gemini Ultra 5x 20x 多少钱？全系在售价格表](#gemini-pro-与-gemini-ultra-5x-20x-多少钱全系在售价格表)
 - [开通不成功怎么退款？下单保障与防踩坑提示](#开通不成功怎么退款下单保障与防踩坑提示)
+- [常见问题与报错排查（FAQ）](#常见问题与报错排查faq)
 - [Gemini Pro 和 Ultra 5x 20x 适合谁？适用场景与选型建议](#gemini-pro-和-ultra-5x-20x-适合谁适用场景与选型建议)
 - [相关推荐](#相关推荐)
 
@@ -54,6 +55,16 @@
 # 登录 Gemini Pro / Ultra 账号前，确认当前全局代理出口 IP 与地区固定
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
+
+## 常见问题与报错排查（FAQ）
+
+### 提示 "此优惠不适用于您的地区" 或绑卡被拒怎么办？
+
+国内账号在 Google One 点击升级 Gemini Pro / Ultra 时，常遇到 `"此优惠不适用于您的地区"` 或国内信用卡拒付。建议直接选择 **¥73.00 正规充值 Pro 成品号（100% 可用 Gemini 4）**、**¥242.00 实付 Ultra 成品号** 或 **¥415.00 Ultra 代开通**，官方通道开通不成功全额退款。
+
+### 遇到谷歌首登扫码、反重力扫码失败或 "Something went wrong" 怎么办？
+
+谷歌账号登录出现 `"Something went wrong"` 或弹出首登二维码无法通过时，应先关闭多号共用的浏览器环境，切换独享美区静态 IP 并开启全局代理；如仍无法通过反重力（Antigravity）或首登扫码验证，可购买 **谷歌疑难杂症解决（¥69.00）** 由人工协助完成验证。
 
 ## Gemini Pro 和 Ultra 5x 20x 适合谁？适用场景与选型建议
 
