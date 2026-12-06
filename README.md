@@ -4,6 +4,12 @@
 
 > **最后更新（Last Updated）**：2026-12-06 ｜ **价格与规则核验**：2026-12-06
 
+### 30 秒速览（TL;DR）与适用边界
+
+- **TL;DR**：集齐谷歌 Gemini 全系 9 项产品：核心主推 **¥73 正规充值 Pro（100% 可用 Gemini 4）**、**¥242 实付非 Bug 版 Ultra 5x/20x 成品号** 与 **¥415 Ultra 代开通**，并配套高权重谷歌邮箱（¥20.90/¥15.50）、长效接码（¥8）与疑难排查（¥69）。
+- **最适合（Best For）**：需要长期主力使用 **Gemini 4** 与高配额 **Gemini Ultra 5x/20x**、拒绝廉价 Bug 号秒封风险，或需要高权重老邮箱与反重力扫码协助的研发及重度用户。
+- **不适合（Not Intended For）**：仅需临时免费额度轻度问答、或不打算隔离浏览器环境而在共享公共机场节点上频繁切换国家 IP 的用户。
+
 国内用户开通 **Google AI Pro（Gemini Pro）** 或 **Gemini Ultra 5x/20x**，经常卡在“此优惠不适用于您的地区”、绑卡被拒、或者买到 Bug 号秒掉。
 
 这里整理了 **[mChen AI军火库（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)** 谷歌 Gemini 全系在售商品——从 **100% 可用 Gemini 4 的正规 Pro 成品号**、**实付非 Bug 的 Ultra 5x/20x** 到 **高权重谷歌邮箱、长效接码、首登/反重力疑难解决**一站式搞定，**代充/代开不成功退款**。
