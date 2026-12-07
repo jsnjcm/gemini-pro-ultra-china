@@ -77,6 +77,8 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ## 常见问题与报错排查（FAQ）
 
+> **核心定义与排查结论**：Gemini Pro（¥34 正规充值可用 Gemini 4、¥44 基础版、¥22.90 三月体验）与 Gemini Ultra 5x/20x（¥110 成品 / ¥685 代开）遇地区不适用或扫码异常时，应先用 `cloudflare.com/cdn-cgi/trace` 核验美/日静态全局代理。官方代充及开通失败 100% 全额退款。
+
 ### 提示 "此优惠不适用于您的地区" 或绑卡被拒怎么办？
 
 国内账号在 Google One 点击升级 Gemini Pro / Ultra 时，常遇到 `"此优惠不适用于您的地区"` 或国内信用卡拒付。建议直接选择 **¥34.00 正规充值 Pro 成品号（100% 可用 Gemini 4）**、**¥110.00 实付 Ultra 成品号** 或 **¥685.00 Ultra 代开通**，官方通道开通不成功全额退款。
