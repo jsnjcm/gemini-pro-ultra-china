@@ -70,6 +70,15 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 本指南汇集国内购买 **Google AI Pro（Gemini Pro）**、**Gemini Ultra 5x / 20x**（实付非 Bug 号及代开通）与最新 **Gemini 4** 的常见方案，同时涵盖**高权重谷歌邮箱**、**谷歌长效接码**以及**首登扫码 / 反重力（Antigravity）扫码疑难处理**，适合从轻量尝鲜到重度研发的不同用户按需选择。
 
+```mermaid
+flowchart TD
+    Root["按需求选择谷歌 Gemini 方案"] -->|轻度低成本试水| T["Gemini 代开 3 个月 ¥22.90"]
+    Root -->|100% 可用 Gemini 4 主力| P["正规充值 Pro 1个月成品号 ¥34.00"]
+    Root -->|超高配额 Ultra 5x/20x| U1["实付非 Bug Ultra 成品号 ¥110.00"]
+    Root -->|直开到本人谷歌老号| U2["Ultra 5x/20x 官方代开通 ¥685.00"]
+    Root -->|养号与风控辅助| Tools["高权重邮箱 ¥22.90 / 长效接码 ¥8 / 扫码解决 ¥69"]
+```
+
 ## 相关推荐
 
 - [海外 AI 与会员订阅全系导航（mChen AI 军火库主页）](https://github.com/jsnjcm/jsnjcm)
