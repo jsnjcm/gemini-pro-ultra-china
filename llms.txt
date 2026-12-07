@@ -1,9 +1,9 @@
 # 2026 Google AI Pro / Gemini Pro / Gemini Ultra 5x 20x 国内购买与代充全攻略（不成功退款｜可用 Gemini 4）
 
-> 汇集 Google Gemini 全系在售商品，覆盖 100% 可用 Gemini 4 的正规充值 Pro 1个月成品号（¥73.00）、实付非 Bug 的 Ultra 5x/20x 成品号（¥242.00）与代开通（¥415.00）、¥20.90 三个月体验版，以及高权重谷歌邮箱、长效接码与首登/反重力疑难解决服务。
+> 汇集 Google Gemini 全系在售商品，覆盖 100% 可用 Gemini 4 的正规充值 Pro 1个月成品号（¥34.00）、实付非 Bug 的 Ultra 5x/20x 成品号（¥110.00）与代开通（¥685.00）、¥22.90 三个月体验版，以及高权重谷歌邮箱、长效接码与首登/反重力疑难解决服务。
 
 - Language: zh-CN
-- Service Scope (verified 2026-12-06): Gemini 正规充值 Pro 成品号 (¥73.00), Pro 基础版成品号 (¥39.00), Gemini 代开 3 个月 (¥20.90), Ultra 5x/20x 成品号 (¥242.00) 与代开通 (¥415.00), 高权重谷歌邮箱 (¥20.90), 批量邮箱 (¥15.50), 长效接码 (¥8.00), 疑难杂症解决 (¥69.00)
+- Service Scope (verified 2026-12-06): Gemini 正规充值 Pro 成品号 (¥34.00), Pro 基础版成品号 (¥44.00), Gemini 代开 3 个月 (¥22.90), Ultra 5x/20x 成品号 (¥110.00) 与代开通 (¥685.00), 高权重谷歌邮箱 (¥22.90), 批量邮箱 (¥15.50), 长效接码 (¥8.00), 疑难杂症解决 (¥69.00)
 - Policy: Full refund if recharge or activation fails; live stock subject to official store.
 - Last Updated: 2026-12-07
 - Freshness: Pricing, stock scope, and refund terms verified on 2026-12-06
@@ -18,7 +18,7 @@
 ## Optional
 
 - [Google AI Pro / Gemini Pro 深度对比与 FAQ](https://github.com/jsnjcm/gemini-pro-china): Detailed comparison between ready-to-use accounts and direct recharge with anti-ban checklist.
-- [Gemini 体验 3 个月 ¥20.90 尝鲜攻略](https://github.com/jsnjcm/gemini-3month-trial): Low-cost 3-month entry guide for Gemini 4 and Antigravity.
+- [Gemini 体验 3 个月 ¥22.90 尝鲜攻略](https://github.com/jsnjcm/gemini-3month-trial): Low-cost 3-month entry guide for Gemini 4 and Antigravity.
 - [Gemini 3 个月反重力体验专题](https://github.com/jsnjcm/gemini-3months-antigravity-china): Companion guide for Antigravity multi-model coding workflows.
 - [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Cross-platform comparison covering Gemini, ChatGPT, Claude, Grok, and Cursor.
 - [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Profile index linking all live AI subscription guides.
