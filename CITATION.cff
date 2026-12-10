@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "2026 Gemini Pro / Ultra 5x 20x 国内购买攻略（可用 Gemini 4）"
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.10"
+date-released: "2026-12-10"
+url: "https://github.com/jsnjcm/gemini-pro-ultra-china"
+repository-code: "https://github.com/jsnjcm/gemini-pro-ultra-china"
+keywords:
+  - "gemini"
+  - "pro"
+  - "ultra"
+  - "china"
+  - "ai-subscription"
+  - "mchenhub"
