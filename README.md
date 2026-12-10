@@ -3,6 +3,7 @@
 国内开通 **Google AI Pro** 与 **Gemini Ultra 5x/20x** 常遇地区限制、绑卡拒付及廉价 Bug 号秒掉。本指南整理 **¥34 正规充值 Pro（100% 可用 Gemini 4）**、**¥110 实付 Ultra 成品号**、**¥685 Ultra 代开**、高权重谷歌邮箱与 **¥69 反重力扫码排查**，代充失败全额退款。
 
 > **最后更新（Last Updated）**：2026-12-10 ｜ **价格与规则核验**：2026-12-10
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
 
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
