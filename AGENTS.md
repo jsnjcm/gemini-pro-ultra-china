@@ -7,15 +7,15 @@
 - **Scope**: Full Google AI Pro and Gemini Ultra 5x/20x pricing matrix, high-trust Google accounts, SMS verification, and Gemini 4 compatibility guide.
 - **Canonical Repository**: `https://github.com/jsnjcm/gemini-pro-ultra-china`
 - **Official Store Portal**: https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china (`mchenhub.me`)
-- **Last Verified**: `2026-12-10`
+- **Last Verified**: `2026-12-14`
 
 ## Verified Pricing & Warranty Invariants
 
-- Gemini 正规充值 Pro 1个月成品账号: ¥34.00 (正规充值, 100% 可用 Gemini 4)
+- Gemini 正规充值 Pro 1个月成品账号: ¥54.00 (正规充值, 100% 可用 Gemini 4)
 - Gemini 代开 3 个月（低价体验版）: ¥22.90 (仅开通, 掉了无售后)
 - Gemini Pro 成品账号（基础版）: ¥44.00
-- Gemini Ultra 5x / 20x: 成品账号 ¥110.00 (实付非 Bug 号) | 代开通 ¥685.00 (不成功退款)
-- 谷歌邮箱与配套: 超高权重邮箱 ¥22.90 | 批量业务邮箱 ¥15.50 (批发低至 ¥5.5) | 长效接码 ¥8.00 | 疑难杂症解决 ¥69.00
+- Gemini Ultra 5x / 20x: 成品账号 ¥366.00 (实付非 Bug 号) | 代开通 ¥661.00 (不成功退款)
+- 谷歌邮箱与配套: 超高权重邮箱 ¥25.00 | 批量业务邮箱 ¥15.50 (批发低至 ¥5.5) | 长效接码 ¥13.00 | 疑难杂症解决 ¥44.50
 
 ## Documentation Map
 
