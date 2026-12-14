@@ -1,0 +1,79 @@
+# 2026 Gemini Pro & Ultra 5x/20x China Purchase Guide (Gemini 4)
+
+> **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
+> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-ultra-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
+
+Avoid fragile gray-market 'bug' accounts that get revoked quickly. This catalog guide covers **¥54.00 Official-Paid Pro (100% Gemini 4)**, **¥366.00 Legit Paid Ultra 5x/20x Account**, **¥661.00 Personal Ultra Activation**, **¥22.90 3-Month Trial**, high-trust aged Gmail (**¥25.00**), and **¥44.50 QR verification support**, with **100% full refunds** on activation failure.
+
+<a id="tldr"></a>
+## Quick Summary (TL;DR) & Scope
+
+- **Best For**: Researchers and engineers needing non-bug Gemini Ultra 5x/20x quotas or stable ¥54.00 Gemini 4 Pro accounts.
+- **Not Intended For**: Users connecting via Hong Kong/Mainland nodes or expecting post-activation warranty on ¥22.90 trials.
+- **Refund & Warranty Boundary**: Platform or channel failures receive a **100% full refund with zero fees**. Buyer-side tier mistakes or voluntary cancellations of unused keys deduct a **10%** channel fee (item-specific limits such as 1-hour first-login or activation-only trials are noted in the pricing table).
+- **Guest Order Security**: Always enter an **11+ character lookup password** (your mobile number is recommended) to protect auto-delivered keys from automated scraping.
+
+**Pre-Order Proxy Exit Diagnostic CLI**: Run this command before checkout or first login to confirm a supported static residential exit (`loc=US` / `loc=JP` / `loc=GB`, never `loc=HK` / `loc=CN`) and `warp=off`:
+
+```bash
+curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
+```
+
+<a id="pricing"></a>
+## Verified RMB Pricing Table
+
+| Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
+| --- | --- | --- | --- | --- |
+| Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Official recharge; 100% Gemini 4 compatible | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Legit paid non-bug account with latest models & ultra quota | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini Ultra 5x / 20x Personal Activation | **¥661.00** | Auto-Delivery | Activated directly on your specified Google account | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini 3-Month Trial (Entry) | **¥22.90** | Auto-Delivery | Supports Gemini 4; activation-only (no warranty if dropped) | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini Pro Basic Account | **¥44.00** | Auto-Delivery | Basic Gemini Pro badge | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| High-Trust Aged Gmail | **¥25.00** | Auto-Delivery | Strong anti-ban trust for long-term primary usage | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Fresh Personal Gmail (Bulk) | **¥15.50** | Auto-Delivery | Wholesale pricing down to ¥5.5 | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Google Long-Term SMS | **¥13.00** | Auto-Delivery | 100% code delivery with matching proxy region | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Google Troubleshooting Service | **¥44.50** | Manual Service | Solves first-login QR and Antigravity QR blocks | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+
+### Official USD Benchmarks & Savings
+
+- **Google AI Ultra ($249.99/mo, ~¥1,810/mo)**: **¥366.00** legit paid Ultra account saves ~80%; **¥661.00** personal activation saves ~63%.
+
+<a id="howto"></a>
+## Quick Start: Order, Retrieve 2FA & Verify
+
+1. **Verify Your Proxy Exit**: Run the `cdn-cgi/trace` check above and enable global proxy mode in an isolated browser profile before opening the platform.
+2. **Checkout with 11+ Char Lookup Credential**: Select your SKU on [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) and pay via Alipay or WeChat using an **11+ character lookup password**.
+3. **Redeem & Verify Immediately**: Retrieve auto-delivered credentials or CDK keys in the top **Order Lookup (订单查询)** tab, fetch codes via the in-site **2FA Generator (2FA生成)** if needed, and verify active subscription status immediately.
+
+<a id="faq"></a>
+## Frequently Asked Questions (FAQ)
+
+### Why avoid cheap 'bug' Ultra accounts?
+
+Zero-cost bug accounts are frequently reclaimed by Google. **¥366.00** and **¥661.00** Ultra tiers use real payment methods for sustained quota reliability.
+
+### What if I need a high-trust Gmail before subscribing?
+
+Pair your setup with a **¥25.00 High-Trust Aged Gmail** and keep a single static US/JP residential IP.
+
+<a id="related"></a>
+## Related Repositories
+
+- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
+- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
+- [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial)
+- [gemini-3months-antigravity-china](https://github.com/jsnjcm/gemini-3months-antigravity-china)
+- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)
+
+<a id="sources"></a>
+## Official Verification Sources
+
+- **Google AI 官方订阅与 Antigravity 入口**：[Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions) ｜ [Google Antigravity 官网（antigravity.google）](https://antigravity.google/)
+- **Google 订阅管理与付款支持**：[Google One 帮助中心（support.google.com/googleone）](https://support.google.com/googleone) ｜ [Google Payments 账单中心（payments.google.com）](https://payments.google.com/)
+- **Google 服务状态监控**：[Google Cloud 状态页（status.cloud.google.com）](https://status.cloud.google.com/)
+- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+
+---
+> Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.

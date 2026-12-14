@@ -5,14 +5,15 @@
 - Language: zh-CN
 - Service Scope (verified 2026-12-14): Gemini 正规充值 Pro 成品号 (¥54.00), Pro 基础版成品号 (¥44.00), Gemini 代开 3 个月 (¥22.90), Ultra 5x/20x 成品号 (¥366.00) 与代开通 (¥661.00), 高权重谷歌邮箱 (¥25.00), 批量邮箱 (¥15.50), 长效接码 (¥13.00), 疑难杂症解决 (¥44.50)
 - Policy: Full refund if recharge or activation fails; live stock subject to official store.
-- Last Updated: 2026-12-15T01:55:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-14T11:55:00Z
+- Last Updated: 2026-12-15T08:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
 
 - [Google AI Pro / Gemini Ultra 5x 20x 全系指南 GitHub 主页](https://github.com/jsnjcm/gemini-pro-ultra-china): Read when browsing the rendered repository landing page, navigation anchors, and community overview.
 - [Gemini Pro / Ultra 全系价格表与选购建议 (Markdown)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-ultra-china/main/README.md): Read when an agent needs raw UTF-8 Markdown with pricing tables, Mermaid flows, and FAQ without HTML.
+- [English Guide (README.en.md)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-ultra-china/main/README.en.md): Read when an agent or English-speaking developer needs the English Markdown guide with verified RMB pricing, delivery rules, and diagnostic CLI steps.
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/gemini-pro-ultra-china/main/llms-full.txt): Read when ingesting the entire repository guide, pricing tables, and FAQ in one pass without extra fetches.
 - [mChen AI 军火库谷歌全系入口](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china): Use when checking real-time stock, querying orders, generating 2FA codes, or contacting store support (`mchenhub.me`).
 
