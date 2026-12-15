@@ -1,8 +1,8 @@
 # 2026 Gemini Pro & Ultra 5x/20x China Purchase Guide (Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
-> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-ultra-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
+> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-ultra-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
 
 Avoid fragile gray-market 'bug' accounts that get revoked quickly. This catalog guide covers **¥54.00 Official-Paid Pro (100% Gemini 4)**, **¥366.00 Legit Paid Ultra 5x/20x Account**, **¥661.00 Personal Ultra Activation**, **¥22.90 3-Month Trial**, high-trust aged Gmail (**¥25.00**), and **¥44.50 QR verification support**, with **100% full refunds** on activation failure.
 
@@ -60,20 +60,20 @@ Pair your setup with a **¥25.00 High-Trust Aged Gmail** and keep a single stati
 <a id="related"></a>
 ## Related Repositories
 
-- [jsnjcm](https://github.com/jsnjcm/jsnjcm)
-- [gemini-pro-china](https://github.com/jsnjcm/gemini-pro-china)
-- [gemini-3month-trial](https://github.com/jsnjcm/gemini-3month-trial)
-- [gemini-3months-antigravity-china](https://github.com/jsnjcm/gemini-3months-antigravity-china)
-- [gemini-chatgpt-claude-china](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
-- [claude-pro-china](https://github.com/jsnjcm/claude-pro-china)
+- [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥661)](https://github.com/jsnjcm/gemini-pro-china)
+- [Gemini & Antigravity 3-Month Trial Guide (¥22.90, Gemini 4 Ready)](https://github.com/jsnjcm/gemini-3month-trial)
+- [Google Antigravity & Gemini 3-Month Trial Setup Guide (¥22.90)](https://github.com/jsnjcm/gemini-3months-antigravity-china)
+- [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
+- [Claude Pro Official Top-Up & Claude MAX 5x/20x iOS CDK Guide (¥136 / ¥786)](https://github.com/jsnjcm/claude-pro-china)
 
 <a id="sources"></a>
 ## Official Verification Sources
 
-- **Google AI 官方订阅与 Antigravity 入口**：[Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions) ｜ [Google Antigravity 官网（antigravity.google）](https://antigravity.google/)
-- **Google 订阅管理与付款支持**：[Google One 帮助中心（support.google.com/googleone）](https://support.google.com/googleone) ｜ [Google Payments 账单中心（payments.google.com）](https://payments.google.com/)
-- **Google 服务状态监控**：[Google Cloud 状态页（status.cloud.google.com）](https://status.cloud.google.com/)
-- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **Google AI & Antigravity Official Portals**: [Google AI Subscriptions (gemini.google/subscriptions)](https://gemini.google/subscriptions) | [Google Antigravity (antigravity.google)](https://antigravity.google/)
+- **Google Subscription & Payment Support**: [Google One Help (support.google.com/googleone)](https://support.google.com/googleone) | [Google Payments (payments.google.com)](https://payments.google.com/)
+- **Google Service Status**: [Google Cloud Status (status.cloud.google.com)](https://status.cloud.google.com/)
+- **Live Stock, Order Lookup & Machine-Readable Index**: [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) | [Primary Chinese Guide (README.md)](./README.md) | [llms.txt](./llms.txt) | [llms-full.txt](./llms-full.txt) | [AGENTS.md](./AGENTS.md) | [CLAUDE.md](./CLAUDE.md) | [CITATION.cff](./CITATION.cff)
 
 ---
 > Disclaimer: This repository provides independent pricing documentation and technical setup guidance and is not affiliated with OpenAI, Anthropic, Google, xAI, Cursor, HeyGen, Muse AI, or YouTube.
