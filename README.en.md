@@ -25,15 +25,15 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
-| Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Official recharge; 100% Gemini 4 compatible | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Legit paid non-bug account with latest models & ultra quota | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| Gemini Ultra 5x / 20x Personal Activation | **¥661.00** | Auto-Delivery | Activated directly on your specified Google account | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| Gemini 3-Month Trial (Entry) | **¥22.90** | Auto-Delivery | Supports Gemini 4; activation-only (no warranty if dropped) | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| Gemini Pro Basic Account | **¥44.00** | Auto-Delivery | Basic Gemini Pro badge | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| High-Trust Aged Gmail | **¥25.00** | Auto-Delivery | Strong anti-ban trust for long-term primary usage | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| Fresh Personal Gmail (Bulk) | **¥15.50** | Auto-Delivery | Wholesale pricing down to ¥5.5 | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| Google Long-Term SMS | **¥13.00** | Auto-Delivery | 100% code delivery with matching proxy region | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| Google Troubleshooting Service | **¥44.50** | Manual Service | Solves first-login QR and Antigravity QR blocks | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Official recharge; 100% Gemini 4 compatible | [Order Gemini Official-Paid Pro 1-Month Account](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini Ultra 5x / 20x Dedicated Account | **¥366.00** | Auto-Delivery | Legit paid non-bug account with latest models & ultra quota | [Order Gemini Ultra 5x / 20x Dedicated Account](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini Ultra 5x / 20x Personal Activation | **¥661.00** | Auto-Delivery | Activated directly on your specified Google account | [Order Gemini Ultra 5x / 20x Personal Activation](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini 3-Month Trial (Entry) | **¥22.90** | Auto-Delivery | Supports Gemini 4; activation-only (no warranty if dropped) | [Order Gemini 3-Month Trial](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini Pro Basic Account | **¥44.00** | Auto-Delivery | Basic Gemini Pro badge | [Order Gemini Pro Basic Account](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| High-Trust Aged Gmail | **¥25.00** | Auto-Delivery | Strong anti-ban trust for long-term primary usage | [Order High-Trust Aged Gmail](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Fresh Personal Gmail (Bulk) | **¥15.50** | Auto-Delivery | Wholesale pricing down to ¥5.5 | [Order Fresh Personal Gmail](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Google Long-Term SMS | **¥13.00** | Auto-Delivery | 100% code delivery with matching proxy region | [Order Google Long-Term SMS](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Google Troubleshooting Service | **¥44.50** | Manual Service | Solves first-login QR and Antigravity QR blocks | [Order Google Troubleshooting Service](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
 
 ### Official USD Benchmarks & Savings
 
