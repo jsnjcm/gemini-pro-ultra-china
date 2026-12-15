@@ -1,7 +1,7 @@
 # 2026 Gemini Pro & Ultra 5x/20x China Purchase Guide (Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-ultra-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
 
 Avoid fragile gray-market 'bug' accounts that get revoked quickly. This catalog guide covers **¥54.00 Official-Paid Pro (100% Gemini 4)**, **¥366.00 Legit Paid Ultra 5x/20x Account**, **¥661.00 Personal Ultra Activation**, **¥22.90 3-Month Trial**, high-trust aged Gmail (**¥25.00**), and **¥44.50 QR verification support**, with **100% full refunds** on activation failure.
@@ -38,6 +38,31 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ### Official USD Benchmarks & Savings
 
 - **Google AI Ultra ($249.99/mo, ~¥1,810/mo)**: **¥366.00** legit paid Ultra account saves ~80%; **¥661.00** personal activation saves ~63%.
+
+<a id="comparison"></a>
+## Gemini Pro (¥54) vs Ultra Dedicated Account (¥366) vs Personal Top-Up (¥661)
+
+Choose **Gemini Official-Paid Pro (¥54.00)** for guaranteed **Gemini 4** daily reliability, **Gemini Ultra 5x/20x Dedicated Account (¥366.00)** for cost-effective non-bug Ultra quotas, or **Gemini Ultra Personal Activation (¥661.00)** to upgrade your existing Google account without losing saved Workspace data.
+
+| Plan Comparison | Reference Price | Fulfillment | Gemini 4 & Ultra Quotas | Ideal Use Case |
+| --- | --- | --- | --- | --- |
+| **Gemini 3-Month Trial** | ¥22.90 | Auto-Delivery | Gemini 4 trial; activation-only | Low-budget evaluation (<¥8/mo) |
+| **Gemini Pro Basic Account** | ¥44.00 | Auto-Delivery | Basic Pro badge only | Entry-level web chat |
+| **Official-Paid Pro (1-Mo)** | ¥54.00 | Auto-Delivery | **100% Gemini 4 compatible** | Stable daily coding & research |
+| **Gemini Ultra Dedicated Account** | ¥366.00 | Auto-Delivery | Legit paid 5x/20x non-bug Ultra | Heavy R&D & Deep Research workloads |
+| **Gemini Ultra Personal Activation** | ¥661.00 | Official Activation | Applied directly to your Google ID | Retaining personal history & Drive |
+
+<a id="compatibility"></a>
+## Gemini Pro & Ultra 5x/20x Compatibility Matrix
+
+Use a dedicated US or JP residential proxy rather than datacenter VPNs when operating high-quota **Gemini Ultra** or **Aged Gmail (¥25.00)** workflows.
+
+| Product / Tier | Supported Clients & Ecosystem | Recommended Network & Account Setup | Compatibility & Support Notes |
+| --- | --- | --- | --- |
+| **Official-Paid Pro Account (¥54.00)** | Gemini Web, Gemini 4, Google AI Pro ecosystem | US/JP static residential IP (Global) + isolated Chrome profile | Officially recharged; 100% Gemini 4 compatible |
+| **Gemini Ultra 5x/20x (¥366 / ¥661)** | Deep Research, heavy Gemini 4 R&D, long-context workflows | Dedicated static residential node (no datacenter/shared airport IPs) | Non-bug paid account or own-account upgrade; refund on failure |
+| **Trial (¥22.90) & Pro Basic (¥44.00)** | Web trial & entry-level Pro conversations | Stable supported overseas global exit | ¥22.90 is activation-only; Pro Basic excludes Antigravity guarantees |
+| **Gmail, SMS & QR Fix (¥5.5–¥44.50)** | Aged Gmail (¥25), Bulk Gmail (¥15.50 / ¥5.5+), SMS (¥13), QR Fix (¥44.50) | Isolate verification nodes from daily usage browser profiles | Supports multi-project testing & QR verification recovery |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
