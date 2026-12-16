@@ -39,6 +39,7 @@ All nine Gemini Pro, Ultra 5x/20x, Aged Gmail, and recovery SKUs below reflect l
 | Google Long-Term SMS | **¥13.00** | Auto-Delivery | 100% code delivery with matching proxy region | [Order Google Long-Term SMS](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
 | Google Troubleshooting Service | **¥44.50** | Manual Service | Solves first-login QR and Antigravity QR blocks | [Order Google Troubleshooting Service](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Benchmarked on 2026-12-16 against Google AI Ultra's official $249.99/month (~¥1,810/mo) and AI Pro's $19.99/month (~¥145/mo), ¥366.00 Dedicated Ultra saves ~80%, ¥661.00 Personal Ultra saves ~63%, and ¥54.00 Official-Paid Pro cuts Pro billing by ~63% with genuine Alipay or WeChat billing.
@@ -84,10 +85,12 @@ Deploying Gemini Pro, Ultra 5x/20x, or Aged Gmail via mchenhub.me takes three ve
 
 Verified on 2026-12-16, these answers explain why legitimately paid ¥366.00 and ¥661.00 Ultra accounts avoid the rapid revocation of zero-cost 'bug' accounts, and detail how ¥25.00 High-Trust Aged Gmail prepares clean base accounts under static US or JP residential routing.
 
+<a id="faq-avoid-bug-accounts"></a>
 ### Why avoid cheap 'bug' Ultra accounts?
 
 Zero-cost gray-market 'bug' accounts exploit promo loopholes and are routinely reclaimed by Google within days. As verified on 2026-12-16, ¥366.00 Dedicated Ultra (~80% off $249.99/mo ~¥1,810) and ¥661.00 Personal Ultra (~63% off) use genuine paid billing with 100% failure-refund protection.
 
+<a id="faq-high-trust-gmail"></a>
 ### What if I need a high-trust Gmail before subscribing?
 
 Verified on 2026-12-16, order the ¥25.00 High-Trust Aged Gmail (or ¥15.50 bulk Gmail down to ¥5.50) before activating personal subscriptions, and lock one static US/JP residential IP (`warp=off`). Pair with ¥13.00 SMS or ¥44.50 QR Fix if region checks trigger.

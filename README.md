@@ -45,6 +45,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 | 谷歌长效接码 | **¥13.00** | 自动发货 | 选对地区 100% 来码 | [购买 谷歌长效接码](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
 | 谷歌疑难杂症解决 | **¥44.50** | 人工服务 | 解决谷歌首登扫码、反重力扫码等疑难问题 | [购买 谷歌疑难杂症解决](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
 
+<a id="official-benchmarks"></a>
 ### 官方定价基准与参考来源
 
 对照 [Google AI 官方订阅页（gemini.google/subscriptions）](https://gemini.google/subscriptions) 于 **2026-12-16** 核验的美元基准（1 USD ≈ 7.25 RMB），**¥54.00 Pro** 与 **¥366–¥661 Ultra** 最高较直付省约 79%：
@@ -77,6 +78,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - **高客单订单账号保护**：购买 ¥366.00 / ¥661.00 Ultra 等高价方案强烈建议注册商城账号下单；游客订单必须留足 **11 位以上手机号**作为提取口令。
 - **Google 信任链保护建议**：首登美区静态住宅节点后保持 24 小时以上再改密换绑，全程开启全局代理并固定独立 Chrome Profile，严禁多号同浏览器混登。
 
+<a id="howto-steps"></a>
 ### Gemini Pro / Ultra 5x 20x 下单提卡与 2FA 首登步骤
 
 下单 **¥54.00 正规 Pro** 或 **¥366.00 / ¥661.00 Ultra** 按「核验美/日静态代理并选定档位 → 填写 11 位以上口令完成支付 → 站内提卡与 2FA 首登核验」三步完成，首登扫码受阻可配 ¥44.50 人工解决。
@@ -111,10 +113,12 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 > **核心定义与排查结论**：Gemini Pro（¥54 正规充值可用 Gemini 4、¥44 基础版、¥22.90 三月体验）与 Gemini Ultra 5x/20x（¥366 成品 / ¥661 代开）遇地区不适用或扫码异常时，应先用 `cloudflare.com/cdn-cgi/trace` 核验美/日静态全局代理。官方代充及开通失败 100% 全额退款。
 
+<a id="faq-region-card-declined"></a>
 ### 提示 "此优惠不适用于您的地区" 或绑卡被拒怎么办？
 
 国内账号在 Google One 点击升级 Gemini Pro / Ultra 时，常遇到 `"此优惠不适用于您的地区"` 或国内信用卡拒付。建议直接选择 **¥54.00 正规充值 Pro 成品号（100% 可用 Gemini 4）**、**¥366.00 实付 Ultra 成品号** 或 **¥661.00 Ultra 代开通**，官方通道开通不成功全额退款。
 
+<a id="faq-qr-something-wrong"></a>
 ### 遇到谷歌首登扫码、反重力扫码失败或 "Something went wrong" 怎么办？
 
 谷歌账号登录出现 `"Something went wrong"` 或弹出首登二维码无法通过时，应先关闭多号共用的浏览器环境，切换独享美区静态 IP 并开启全局代理；如仍无法通过反重力（Antigravity）或首登扫码验证，可购买 **谷歌疑难杂症解决（¥44.50）** 由人工协助完成验证。
@@ -138,6 +142,7 @@ flowchart TD
     Root -->|养号与风控辅助| Tools["高权重邮箱 ¥25.00 / 长效接码 ¥13 / 扫码解决 ¥44.50"]
 ```
 
+<a id="vs-pro-and-ultra-tiers"></a>
 ### Gemini Pro（¥54）vs Ultra 成品号（¥366）vs Ultra 代开通（¥661）怎么选？
 
 日常稳定使用 **Gemini 4** 且追求高性价比首选 **正规充值 Pro 1 个月成品号（¥54.00）**；重度科研或长上下文编程需 Ultra 5x/20x 配额时，新开独立环境选 **实付非 Bug Ultra 成品号（¥366.00）**，必须充入本人谷歌老号则选 **Ultra 5x/20x 官方代开通（¥661.00）**。
