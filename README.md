@@ -2,8 +2,8 @@
 
 国内开通 **Google AI Pro** 与 **Gemini Ultra 5x/20x** 常遇地区限制、绑卡拒付以及市面廉价「Bug 号」随时掉订阅的坑。本指南整理 **mChen AI 军火库（mchenhub.me）** 真实付费方案：**¥54.00 正规充值 Pro（100% 可用 Gemini 4）**、**¥366.00 实付 Ultra 成品号**、**¥661.00 Ultra 本人代开**、**¥22.90 三月体验**、高权重谷歌邮箱（¥25.00 / 批量低至 ¥5.5）与 **¥44.50 疑难杂症扫码排查**。针对科研长上下文、NotebookLM 与 Antigravity 编程场景，文中附 `cdn-cgi/trace` 住宅 IP 验真与账号风控隔离清单。官方代充与成品号开通失败 **100% 原路全额退款**，并清晰区分 **¥22.90** 体验档「仅开通无售后」与买家错拍 **10%** 通道费边界。
 
-> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T08:00:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
-> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/gemini-pro-ultra-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
+> **最后更新（Last Updated）**：2026-12-16（`2026-12-16T19:50:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/gemini-pro-ultra-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-pro-ultra-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-pro-ultra-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
 <a id="tldr"></a>
