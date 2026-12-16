@@ -3,10 +3,10 @@
 > 国内开通 Google AI Pro 与 Gemini Ultra 5x/20x 常遇地区限制、绑卡拒付及廉价 Bug 号秒掉。本指南整理 ¥54 正规充值 Pro（100% 可用 Gemini 4）、¥366 实付 Ultra 成品号、¥661 Ultra 代开、高权重谷歌邮箱与 ¥44.50 反重力扫码排查，代充失败全额退款。
 
 - Languages: zh-CN (README.md), en (README.en.md)
-- Service Scope (verified 2026-12-16): Gemini 正规充值 Pro 成品号 (¥54.00), Pro 基础版成品号 (¥44.00), Gemini 代开 3 个月 (¥22.90), Ultra 5x/20x 成品号 (¥366.00) 与代开通 (¥661.00), 高权重谷歌邮箱 (¥25.00), 批量邮箱 (¥15.50), 长效接码 (¥13.00), 疑难杂症解决 (¥44.50)
+- Service Scope (verified 2026-12-17): Gemini 正规充值 Pro 成品号 (¥54.00), Pro 基础版成品号 (¥44.00), Gemini 代开 3 个月 (¥22.90), Ultra 5x/20x 成品号 (¥366.00) 与代开通 (¥661.00), 高权重谷歌邮箱 (¥25.00), 批量邮箱 (¥15.50), 长效接码 (¥13.00), 疑难杂症解决 (¥44.50)
 - Policy: Full refund if recharge or activation fails; live stock subject to official store.
-- Last Updated: 2026-12-16T20:15:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T12:15:00Z
+- Last Updated: 2026-12-17T02:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-16T18:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
