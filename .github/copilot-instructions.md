@@ -1,4 +1,4 @@
-# GitHub Copilot Instructions — 2026 Gemini Pro / Ultra 5x 20x 国内购买攻略（可用 Gemini 4）
+# GitHub Copilot Instructions — Gemini Pro / Ultra 5x 20x 国内购买攻略（2026｜可用 Gemini 4）
 
 > Canonical Single Source of Truth: [`./AGENTS.md`](../AGENTS.md)
 
