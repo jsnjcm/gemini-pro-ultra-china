@@ -111,7 +111,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="compatibility"></a>
 ## Gemini Pro / Ultra 5x 20x 支持哪些客户端与网络环境？兼容矩阵（Compatibility）
 
-选购 **Google AI Pro（¥54.00）**、**Gemini Ultra 5x/20x（¥326 / ¥661）** 或 **高权重谷歌邮箱（¥34.00）** 前，请于 **2026-12-17** 对照下表核验支持端、美区住宅代理与隔离边界：
+选购 **Google AI Pro（¥54.00）**、**Gemini Ultra 5x/20x（¥326 / ¥661）** 或 **高权重谷歌邮箱（¥25.00）** 前，请于 **2026-12-17** 对照下表核验支持端、美区住宅代理与隔离边界：
 
 | 适用产品 / 档位 | 支持平台与客户端 | 推荐网络与账号环境 | 核心兼容与质保说明 |
 | --- | --- | --- | --- |
