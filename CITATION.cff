@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
 title: "Gemini Pro / Ultra 5x 20x 国内购买攻略（2026｜可用 Gemini 4）"
-abstract: "Bilingual (zh-CN / en) benchmark comparing Official-Paid Gemini Pro (¥54.00), Gemini Ultra 5x/20x Dedicated Account (¥326.00), and Personal Activation (¥661.00) alongside Aged Gmail (¥25.00), SMS verification (¥13.00), and QR troubleshooting (¥44.50)."
+abstract: "Bilingual (zh-CN / en) benchmark comparing Official-Paid Gemini Pro (¥54.00), Gemini Ultra 5x/20x Dedicated Account (¥326.00), and Personal Activation (¥661.00) alongside Aged Gmail (¥25.00), SMS verification (¥13.00), and QR troubleshooting (¥24.00)."
 type: dataset
 authors:
   - alias: "jsnjcm"
