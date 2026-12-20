@@ -1,10 +1,10 @@
 # Gemini Pro & Ultra 5x/20x China Purchase Guide (2026 | Gemini 4)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-20T19:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-21T01:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-ultra-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-pro-ultra-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-pro-ultra-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
 
-Avoid fragile gray-market 'bug' accounts that get revoked mid-project when subscribing to **Google AI Pro** or **Gemini Ultra 5x/20x**. This catalog guide covers verified Alipay and WeChat Pay options on **mChen AI Store (mchenhub.me)**: **¥54.00 Official-Paid Pro (100% Gemini 4)**, **¥326.00 Legit Paid Ultra 5x/20x Account**, **¥651.00 Personal Ultra Activation**, **¥22.90 3-Month Trial**, high-trust aged Gmail (**¥25.00**; bulk from **¥5.5**), and **¥24.00 QR Verification Support**.
+**`gemini-pro-ultra-china`** is a verified anti-revocation buying guide by **mChen AI Store (mchenhub.me)** for **Google AI Pro** and **Gemini Ultra 5x/20x**, covering **Official-Paid Pro (`item/488`, ¥54.00)**, **Paid Ultra Account (`item/513`, ¥326.00)**, **Personal Ultra (`item/701`, ¥651.00)**, **3-Month Trial (¥22.90)**, aged Gmail (**¥25.00**), and **QR Support (¥24.00)**.
 
 This Gemini Pro and Ultra guide includes a `cdn-cgi/trace` US/JP residential IP diagnostic and isolated Chrome profile rules for Deep Research, NotebookLM, and Antigravity. Channel activation failures qualify for a **100% full refund**, while the **¥22.90** trial explicitly covers initial activation only and unused buyer-error returns incur a **10%** fee.
 
