@@ -3,7 +3,7 @@
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/gemini-pro-ultra-china",
   "server_version": "2026.12.20",
-  "description": "Bilingual (zh-CN / en) benchmark comparing Official-Paid Gemini Pro (¥54.00), Gemini Ultra 5x/20x Dedicated Account (¥326.00), and Personal Activation (¥661.00) alongside Aged Gmail (¥25.00), SMS verification (¥13.00), and QR troubleshooting (¥24.00).",
+  "description": "Bilingual (zh-CN / en) benchmark comparing Official-Paid Gemini Pro (¥54.00), Gemini Ultra 5x/20x Dedicated Account (¥326.00), and Personal Activation (¥651.00) alongside Aged Gmail (¥25.00), SMS verification (¥13.00), and QR troubleshooting (¥24.00).",
   "url": "https://gitmcp.io/jsnjcm/gemini-pro-ultra-china",
   "transport": "http",
   "endpoints": {
