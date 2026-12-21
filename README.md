@@ -4,7 +4,7 @@
 
 针对科研长上下文、NotebookLM 与 Antigravity 编程场景，文中附 `cdn-cgi/trace` 住宅 IP 验真与账号风控隔离清单。官方代充与成品号开通失败 **100% 原路全额退款**，并清晰区分 **¥22.90** 体验档「仅开通无售后」与买家错拍 **10%** 通道费边界。
 
-> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T07:35:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T13:25:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
 > **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/gemini-pro-ultra-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-pro-ultra-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-pro-ultra-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
