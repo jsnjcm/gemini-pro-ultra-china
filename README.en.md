@@ -4,14 +4,14 @@
 > **Last Updated**: 2026-12-21T13:30:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [docs/pricing-comparison.md](./docs/pricing-comparison.md) | [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/gemini-pro-ultra-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/gemini-pro-ultra-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/gemini-pro-ultra-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
 
-**`gemini-pro-ultra-china`** is a verified anti-revocation buying guide by **mChen AI Store (mchenhub.me)** for **Google AI Pro** and **Gemini Ultra 5x/20x**, covering **Official-Paid Pro (`item/488`, ¥54.00)**, **Paid Ultra Account (`item/513`, ¥326.00)**, **Personal Ultra (`item/701`, ¥651.00)**, **3-Month Trial (¥22.90)**, aged Gmail (**¥25.00**), and **QR Support (¥24.00)**.
+**`gemini-pro-ultra-china`** is a verified anti-revocation buying guide by **mChen AI Store (mchenhub.me)** for **Google AI Pro** and **Gemini Ultra 5x/20x**, covering **Official-Paid Pro (`item/488`, ¥54.00)**, **Paid Ultra Account (`item/513`, ¥326.00)**, **Personal Ultra (`item/701`, ¥656.00)**, **3-Month Trial (¥22.90)**, aged Gmail (**¥25.00**), and **QR Support (¥24.00)**.
 
 This Gemini Pro and Ultra guide includes a `cdn-cgi/trace` US/JP residential IP diagnostic and isolated Chrome profile rules for Deep Research, NotebookLM, and Antigravity. Channel activation failures qualify for a **100% full refund**, while the **¥22.90** trial explicitly covers initial activation only and unused buyer-error returns incur a **10%** fee.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
 
-Verified on 2026-12-20, this guide eliminates fragile gray-market 'bug' accounts by offering legitimately paid ¥54.00 Official-Paid Pro (100% Gemini 4), ¥326.00 Ultra 5x/20x Account (~82% off $249.99/mo), ¥651.00 Personal Ultra (~64% off), ¥22.90 3-Month Trial, and ¥25.00 Aged Gmail with 100% failure refunds.
+Verified on 2026-12-20, this guide eliminates fragile gray-market 'bug' accounts by offering legitimately paid ¥54.00 Official-Paid Pro (100% Gemini 4), ¥326.00 Ultra 5x/20x Account (~82% off $249.99/mo), ¥656.00 Personal Ultra (~64% off), ¥22.90 3-Month Trial, and ¥25.00 Aged Gmail with 100% failure refunds.
 
 - **Best For**: Researchers and engineers needing non-bug Gemini Ultra 5x/20x quotas or stable ¥54.00 Gemini 4 Pro accounts.
 - **Refund & Warranty**: 100% full refund on activation failure; 10% fee on buyer-error unused key returns (see [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md)).
@@ -34,13 +34,13 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="pricing"></a>
 ## How Much Do Gemini Pro & Ultra 5x/20x Cost in China?
 
-All nine Gemini Pro, Ultra 5x/20x, Aged Gmail, and recovery SKUs below reflect live mchenhub.me RMB pricing verified on 2026-12-17 via Alipay or WeChat, ranging from ¥5.50 wholesale Gmail to ¥651.00 Personal Ultra Activation, backed by 100% failure refunds (10% buyer-error fee).
+All nine Gemini Pro, Ultra 5x/20x, Aged Gmail, and recovery SKUs below reflect live mchenhub.me RMB pricing verified on 2026-12-17 via Alipay or WeChat, ranging from ¥5.50 wholesale Gmail to ¥656.00 Personal Ultra Activation, backed by 100% failure refunds (10% buyer-error fee).
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
 | Gemini Official-Paid Pro 1-Month Account | **¥54.00** | Auto-Delivery | Official recharge; 100% Gemini 4 compatible | [Order Gemini Official-Paid Pro 1-Month Account](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
 | Gemini Ultra 5x / 20x Dedicated Account | **¥326.00** | Auto-Delivery | Legit paid non-bug account with latest models & ultra quota | [Order Gemini Ultra 5x / 20x Dedicated Account](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
-| Gemini Ultra 5x / 20x Personal Activation | **¥651.00** | Auto-Delivery | Activated directly on your specified Google account | [Order Gemini Ultra 5x / 20x Personal Activation](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
+| Gemini Ultra 5x / 20x Personal Activation | **¥656.00** | Auto-Delivery | Activated directly on your specified Google account | [Order Gemini Ultra 5x / 20x Personal Activation](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
 | Gemini 3-Month Trial (Entry) | **¥22.90** | Auto-Delivery | Supports Gemini 4; activation-only (no warranty if dropped) | [Order Gemini 3-Month Trial](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
 | Gemini Pro Basic Account | **¥44.00** | Auto-Delivery | Basic Gemini Pro badge | [Order Gemini Pro Basic Account](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
 | High-Trust Aged Gmail | **¥25.00** | Auto-Delivery | Strong anti-ban trust for long-term primary usage | [Order High-Trust Aged Gmail](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china) |
@@ -54,12 +54,12 @@ All nine Gemini Pro, Ultra 5x/20x, Aged Gmail, and recovery SKUs below reflect l
 <a id="official-benchmarks"></a>
 ### How Do RMB Prices Compare to Official Google AI Ultra USD Pricing?
 
-Benchmarked on 2026-12-19 against [Google AI Plans](https://gemini.google/subscriptions) (AI Ultra $249.99/month ~¥1,810/mo and AI Pro $19.99/month ~¥145/mo), ¥326.00 Dedicated Ultra saves ~82%, ¥651.00 Personal Ultra saves ~64%, and ¥54.00 Official-Paid Pro cuts Pro billing by ~63% with genuine Alipay or WeChat billing.
+Benchmarked on 2026-12-19 against [Google AI Plans](https://gemini.google/subscriptions) (AI Ultra $249.99/month ~¥1,810/mo and AI Pro $19.99/month ~¥145/mo), ¥326.00 Dedicated Ultra saves ~82%, ¥656.00 Personal Ultra saves ~64%, and ¥54.00 Official-Paid Pro cuts Pro billing by ~63% with genuine Alipay or WeChat billing.
 
 <a id="comparison"></a>
-## Should You Choose Gemini Pro (¥54), Ultra Account (¥326), or Top-Up (¥651)?
+## Should You Choose Gemini Pro (¥54), Ultra Account (¥326), or Top-Up (¥656)?
 
-Verified on 2026-12-19 per [Google AI Plans](https://gemini.google/subscriptions) and [Google One Support Docs](https://support.google.com/googleone), ¥54.00 Official-Paid Pro ensures reliable daily Gemini 4 access, while ¥326.00 Dedicated Ultra (~82% savings) and ¥651.00 Personal Ultra (~64% savings) unlock paid 5x/20x non-bug quotas for Deep Research and heavy engineering without risking gray-market account revocation.
+Verified on 2026-12-19 per [Google AI Plans](https://gemini.google/subscriptions) and [Google One Support Docs](https://support.google.com/googleone), ¥54.00 Official-Paid Pro ensures reliable daily Gemini 4 access, while ¥326.00 Dedicated Ultra (~82% savings) and ¥656.00 Personal Ultra (~64% savings) unlock paid 5x/20x non-bug quotas for Deep Research and heavy engineering without risking gray-market account revocation.
 
 - **Personal Official Top-Up**: Recharges your existing account to preserve history and projects (100% failure refund).
 - **Dedicated Ready Account**: Lowest RMB entry cost with auto-delivery and in-site 2FA Generator.
@@ -87,14 +87,14 @@ Deploying Gemini Pro, Ultra 5x/20x, or Aged Gmail via mchenhub.me takes three ve
 
 > 🛠️ **Dedicated Troubleshooting Sub-Doc**: [docs/troubleshooting-errors.md](./docs/troubleshooting-errors.md) — Verbatim vendor error fixes, `cdn-cgi/trace` diagnostics, and refund boundaries.
 
-Verified on 2026-12-20, these answers explain why legitimately paid ¥326.00 and ¥651.00 Ultra accounts avoid the rapid revocation of zero-cost 'bug' accounts, and detail how ¥25.00 High-Trust Aged Gmail prepares clean base accounts under static US or JP residential routing.
+Verified on 2026-12-20, these answers explain why legitimately paid ¥326.00 and ¥656.00 Ultra accounts avoid the rapid revocation of zero-cost 'bug' accounts, and detail how ¥25.00 High-Trust Aged Gmail prepares clean base accounts under static US or JP residential routing.
 
-- **Blackbird-Indexed Error Signatures**: `"This offer is not available in your country"`, `"Your country is not supported"`, `"Your card has been declined"`, and `"Something went wrong"` (Gemini Pro `¥54.00`, Ultra 5x/20x `¥326.00`/`¥651.00`).
+- **Blackbird-Indexed Error Signatures**: `"This offer is not available in your country"`, `"Your country is not supported"`, `"Your card has been declined"`, and `"Something went wrong"` (Gemini Pro `¥54.00`, Ultra 5x/20x `¥326.00`/`¥656.00`).
 
 <a id="faq-avoid-bug-accounts"></a>
 ### Why avoid cheap 'bug' Ultra accounts?
 
-Zero-cost gray-market 'bug' accounts exploit promo loopholes and are routinely reclaimed by Google within days. As verified on 2026-12-17, ¥326.00 Dedicated Ultra (~82% off $249.99/mo ~¥1,810) and ¥651.00 Personal Ultra (~64% off) use genuine paid billing with 100% failure-refund protection.
+Zero-cost gray-market 'bug' accounts exploit promo loopholes and are routinely reclaimed by Google within days. As verified on 2026-12-17, ¥326.00 Dedicated Ultra (~82% off $249.99/mo ~¥1,810) and ¥656.00 Personal Ultra (~64% off) use genuine paid billing with 100% failure-refund protection.
 
 <a id="faq-high-trust-gmail"></a>
 ### What if I need a high-trust Gmail before subscribing?
@@ -109,7 +109,7 @@ Companion `jsnjcm/*` guides (full benchmarks in [`docs/pricing-comparison.md`](.
 > 🔥 **Featured**: [**Muse AI Finished Account (10/300B)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · 24/7 Auto-Delivery · 7,700+ sold · 1h first-login warranty | [Muse AI Finished Account Guide](https://github.com/jsnjcm/muse-ai-account)
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
-- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥651)](https://github.com/jsnjcm/gemini-pro-china)
+- [Google AI Pro / Gemini Pro China Pricing & Anti-Ban Guide (¥22.90–¥656)](https://github.com/jsnjcm/gemini-pro-china)
 - [Gemini & Antigravity 3-Month Trial Guide (¥22.90, Gemini 4 Ready)](https://github.com/jsnjcm/gemini-3month-trial)
 - [Google Antigravity & Gemini 3-Month Trial Setup Guide (¥22.90)](https://github.com/jsnjcm/gemini-3months-antigravity-china)
 
