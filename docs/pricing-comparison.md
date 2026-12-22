@@ -1,7 +1,7 @@
 # Gemini Pro & Ultra 5x/20x China Purchase Guide (2026 | Gemini 4) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
-> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T19:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`gemini-pro-ultra-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Full Google AI Pro and Gemini Ultra 5x/20x pricing matrix, high-trust Google accounts, SMS verification, and Gemini 4 compatibility guide. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china).
 
