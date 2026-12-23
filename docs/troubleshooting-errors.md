@@ -1,7 +1,7 @@
 # Gemini Pro & Ultra 5x/20x China Purchase Guide (2026 | Gemini 4) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=gemini-pro-ultra-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T19:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`gemini-pro-ultra-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: Full Google AI Pro and Gemini Ultra 5x/20x pricing matrix, high-trust Google accounts, SMS verification, and Gemini 4 compatibility guide. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -19,7 +19,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
@@ -64,7 +65,9 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 
 - **谷歌全系开通失败全额赔付**：无论选购 **¥54.00 正规充值 Pro**、**¥326.00 实付 Ultra 成品号**、**¥656.00 Ultra 代开通** 还是 **高权重谷歌邮箱 / 长效接码**，只要因平台交付或渠道原因失败即 **100% 全额退款**；买家错选档位等个人退单扣 **10%** 手续费。
 - **高权重邮箱与 2FA 工具配套**：拿到谷歌成品号或高权重邮箱后，可在官网顶部「订单查询」自助取卡，并利用「2FA生成」工具生成动态验证码，避免三方工具泄露密钥。
-- **高客单订单账号保护**：购买 ¥326.00 / ¥656.00 Ultra 等高价方案强烈建议注册商城账号下单；游客订单必须留足 **11 位以上手机号**作为提取口令。
+
+> [!TIP]
+> **高客单订单账号保护**：购买 ¥326.00 / ¥656.00 Ultra 等高价方案强烈建议注册商城账号下单；游客订单必须留足 **11 位以上手机号**作为提取口令。
 - **Google 信任链保护建议**：首登美区静态住宅节点后保持 24 小时以上再改密换绑，全程开启全局代理并固定独立 Chrome Profile，严禁多号同浏览器混登。
 
 <a id="en-faq"></a>
