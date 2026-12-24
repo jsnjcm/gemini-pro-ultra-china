@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/gemini-pro-ultra-china",
-  "server_version": "2026.12.23",
+  "server_version": "2026.12.24",
   "description": "Bilingual (zh-CN / en) benchmark comparing Official-Paid Gemini Pro (¥54.00), Gemini Ultra 5x/20x Dedicated Account (¥326.00), and Personal Activation (¥656.00) alongside Aged Gmail (¥25.00), SMS verification (¥13.00), and QR troubleshooting (¥24.00).",
   "url": "https://gitmcp.io/jsnjcm/gemini-pro-ultra-china",
   "transport": "http",
@@ -73,20 +73,20 @@
       {
         "path": "README.en.md",
         "role": "english-digest",
-        "bytes": 18061,
-        "approx_tokens": 4516
+        "bytes": 18319,
+        "approx_tokens": 4580
       },
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 35907,
-        "approx_tokens": 8977
+        "bytes": 36429,
+        "approx_tokens": 9108
       },
       {
         "path": "llms-full.txt",
         "role": "full-context-bundle",
-        "bytes": 38914,
-        "approx_tokens": 9729
+        "bytes": 39494,
+        "approx_tokens": 9874
       }
     ],
     "skills": {
